@@ -17,3 +17,43 @@ It scans your library, saves track metadata in SQLite, and serves it over a simp
 git clone https://github.com/<your-username>/openstream-mp3.git
 cd openstream-mp3/server
 npm install
+```
+
+### 2. Configure
+Copy the example env file and adjust values:
+```bash
+cp .env.example .env
+```
+
+Edit `.env` to point `MEDIA_DIR` to your MP3 folder.
+
+### 3. Create admin user
+```bash
+npm run seed:admin
+```
+
+### 4. Scan your music
+```bash
+npm run scan
+```
+
+### 5. Start the server
+```bash
+npm start
+```
+
+Open: [http://localhost:4000](http://localhost:4000)
+
+## Default Login
+- **Username:** `admin`  
+- **Password:** `admin123`  
+(You can change these in `.env` before seeding.)
+
+## Roadmap
+- Album art  
+- Playlists  
+- User roles  
+- Mobile-friendly UI  
+
+## License
+MIT
